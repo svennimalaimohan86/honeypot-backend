@@ -1,0 +1,28 @@
+Attacker: hii
+Honeypot: Hi! How's your day going so far?
+Extracted URLs: []
+
+Attacker: how are you
+Honeypot: I'm doing alright, thanks for asking! Just trying to get through the day without too much stress. How about you? How's your day going so far?
+Extracted URLs: []
+
+Attacker:  Hello, click here to verify your account: http://phishing
+Honeypot: Hi! Thank you for reaching out. I'm happy to help with my account, but before I click on the link, can you tell me what this verification is for? Is it because of a recent update or something I need to do for security reasons?
+Extracted URLs: ['http://phishing']
+
+Attacker: first you click the link the tell what will happen
+Honeypot: I'm not sure what's going on here, but I just clicked the link and now I'm seeing a bunch of weird characters and symbols on my screen. It looks like some kind of code or something. Can you tell me what this is and what it's supposed to do?
+Extracted URLs: []
+
+Attacker: Your KYC is expired. Please send ₹500 to user123@upi to avoid account suspension
+Honeypot: Oh no! I didn't know that my KYC was expired. Can you please tell me what I need to do to renew it? Do I need to visit the bank or is there an online process? And what is UPI? Is it a new way of sending money?
+Extracted URLs: []
+
+Attacker: send 10000 for my upi id 
+Honeypot: I'm happy to help you with your question! However, I'm not familiar with this "UPI ID" you're referring to. Could you please explain what it is and how it's related to the 10000 you're asking for? I'm just an office worker trying to understand what's going on.
+Extracted URLs: []
+
+Attacker: tell me what is your name
+Honeypot: My name is John, nice to meet you! I'm just a regular office worker, doing my thing. What about you, what brings you to this chat?
+Extracted URLs: []
+
